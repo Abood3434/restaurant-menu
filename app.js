@@ -531,7 +531,7 @@ const menu = [
                     ar: "صلصة مكسيكية حارة جداً."
                 },
 
-                image: "images/salsa.jpg",
+                image: "images/spicy.jpg",
 
                 variants: [
                     {
